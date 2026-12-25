@@ -12,10 +12,10 @@ Staj sürecinde farklı veri setleri üzerinde çalışarak veri analizi, görse
 
 | Proje | Açıklama | Teknoloji |
 |---|---|---|
-| [Student Habits Analysis](./student-habits/) | Öğrenci alışkanlıklarının analizi ve görselleştirilmesi | QlikView |
-| [UCL 2021/22 Analysis](./ucl-analysis/) | UEFA Şampiyonlar Ligi oyuncu performanslarının analizi | QlikView |
-| [Chocolate Sales Analysis](./chocolate-sales/) | Çikolata satış verilerinin analizi ve satış performansının incelenmesi | QlikView |
-| [Retail Data Analysis](./retail-analysis/) | Perakende verilerinin analizi ve görselleştirilmesi | QlikView |
+| [Student Habits Analysis](./01-student-habits/) | Öğrenci alışkanlıklarının analizi ve görselleştirilmesi | QlikView |
+| [UCL 2021/22 Analysis](./03-football-analytics/) | UEFA Şampiyonlar Ligi oyuncu performanslarının analizi | QlikView |
+| [Chocolate Sales Analysis](./02-chocolate-sales/) | Çikolata satış verilerinin analizi ve satış performansının incelenmesi | QlikView |
+| [Retail Data Analysis](./04-retail-store/) | Perakende verilerinin analizi ve görselleştirilmesi | QlikView |
 
 ### 🛠️ Kullanılan Teknolojiler
 - QlikView
@@ -43,10 +43,10 @@ Throughout my internship, I gained hands-on experience in data analysis, data vi
 
 | Project | Description | Technology |
 |---|---|---|
-| [Student Habits Analysis](./student-habits/) | Analysis and visualization of student habits | QlikView |
-| [UCL 2021/22 Analysis](./ucl-analysis/) | Analysis of UEFA Champions League player performances | QlikView |
-| [Chocolate Sales Analysis](./chocolate-sales/) | Analysis of chocolate sales data and sales performance | QlikView |
-| [Retail Data Analysis](./retail-analysis/) | Analysis and visualization of retail data | QlikView |
+| [Student Habits Analysis](./01-student-habits/) | Analysis and visualization of student habits | QlikView |
+| [UCL 2021/22 Analysis](./03-football-analytics/) | Analysis of UEFA Champions League player performances | QlikView |
+| [Chocolate Sales Analysis](./02-chocolate-sales/) | Analysis of chocolate sales data and sales performance | QlikView |
+| [Retail Data Analysis](./04-retail-store/) | Analysis and visualization of retail data | QlikView |
 
 ### 🛠️ Technologies Used
 - QlikView
